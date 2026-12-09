@@ -1,5 +1,7 @@
 # CSV Order Cleaning Demo
 
+[![Tests](https://github.com/snufy89/csv-cleaning-demo/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/snufy89/csv-cleaning-demo/actions/workflows/tests.yml)
+
 A small Python tool that standardizes fictional order data without silently discarding questionable records. The sample yields **10 clean orders and 5 rows for review from 15 input records**.
 
 ## Run it
