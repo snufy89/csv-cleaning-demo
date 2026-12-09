@@ -1,0 +1,6 @@
+line,order_id,customer,amount,reason,extra_values
+12,ord-002,Ben Stone,42,duplicate_order_id,
+13,ORD-011,,13.00,missing_customer,
+14,ORD-012,Lee Lake,free,invalid_amount,
+15,ORD-013,Mira Snow,0.00,invalid_amount,
+16,bad-id,Noa Hill,5.00,invalid_order_id,

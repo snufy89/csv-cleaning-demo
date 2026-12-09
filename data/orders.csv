@@ -1,0 +1,16 @@
+order_id,customer,amount
+ ord-001 ,  Ada   Pine  ,19.5
+ORD-002,Ben Stone,42
+ord-003,Cleo Park,7.05
+ORD-004,Dev Lane,100.00
+ORD-005,Eli Vale,10.0
+ORD-006,Fern Reed,64.25
+ORD-007,Gio Holt,3
+ORD-008,Hana West,23.1
+ORD-009,Ira Brook,8.75
+ORD-010,Jules Moss,11.00
+ord-002,Ben Stone,42
+ORD-011,,13.00
+ORD-012,Lee Lake,free
+ORD-013,Mira Snow,0.00
+bad-id,Noa Hill,5.00
